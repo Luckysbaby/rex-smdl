@@ -2,8 +2,8 @@
   "name": "luyett-cdn",
   "title": "luyett 路也聚合（CDN版）",
   "description": "Darklessing/catvod luyett.juhe.rex 的 CDN 地址版，模块仍来自原仓库，仅换加速地址。",
-  "icon": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/icon/luye.PNG",
-  "logo": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/icon/luye.PNG",
+  "icon": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/icon/luye.PNG",
+  "logo": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/icon/luye.PNG",
   "widgets": [
     {
       "id": "rex.wanoujuhe",
@@ -13,7 +13,7 @@
       "version": "1.0.0",
       "author": "luyett",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/wanoujuhe%28rex%29.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/wanoujuhe%28rex%29.js"
     },
     {
       "id": "rex.tgsou",
@@ -23,7 +23,7 @@
       "version": "1.0.0",
       "author": "luyett",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/tgsou%28rex%29.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/tgsou%28rex%29.js"
     },
     {
       "id": "rex.dongpiandi",
@@ -33,7 +33,7 @@
       "version": "1.0.0",
       "author": "luyett",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/dongpiandi.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/dongpiandi.js"
     },
     {
       "id": "rex.tvbyunbo",
@@ -43,7 +43,7 @@
       "version": "1.0.0",
       "author": "luyett",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/TVByunbo.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/TVByunbo.js"
     },
     {
       "id": "rex.shanzha",
@@ -53,7 +53,7 @@
       "version": "1.0.0",
       "author": "luyett",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/shanzha.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/shanzha.js"
     },
     {
       "id": "rex.fenzhu",
@@ -63,7 +63,7 @@
       "version": "1.0.0",
       "author": "VLE",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/fenzhu.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/fenzhu.js"
     },
     {
       "id": "rex.juxiafan",
@@ -73,7 +73,7 @@
       "version": "1.0.0",
       "author": "VLE",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/juxiafan.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/juxiafan.js"
     },
     {
       "id": "rex.mengtaiqi",
@@ -83,7 +83,7 @@
       "version": "1.0.0",
       "author": "VLE",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/mengtaiqi.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/mengtaiqi.js"
     },
     {
       "id": "rex.piku",
@@ -93,7 +93,7 @@
       "version": "1.0.0",
       "author": "VLE",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/piku.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/piku.js"
     },
     {
       "id": "rex.xianyu",
@@ -103,7 +103,7 @@
       "version": "1.0.0",
       "author": "VLE",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/xianyu.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/xianyu.js"
     },
     {
       "id": "rex.xiaohuangren",
@@ -113,7 +113,7 @@
       "version": "1.0.0",
       "author": "VLE",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/xiaohuangren.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/xiaohuangren.js"
     },
     {
       "id": "rex.xiaoshizi",
@@ -123,7 +123,7 @@
       "version": "1.0.0",
       "author": "VLE",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/xiaoshizi.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/xiaoshizi.js"
     },
     {
       "id": "rex.zhuijudaren",
@@ -133,7 +133,7 @@
       "version": "1.0.0",
       "author": "VLE",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/zhuijudaren.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/zhuijudaren.js"
     },
     {
       "id": "rex.pianku",
@@ -143,7 +143,7 @@
       "version": "1.0.0",
       "author": "speedo",
       "icon": "",
-      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/pianku.js"
+      "url": "https://cdn.statically.io/gh/Darklessing/catvod@main/rex/modules/pianku.js"
     }
   ]
 }
