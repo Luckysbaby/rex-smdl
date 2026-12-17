@@ -1,0 +1,149 @@
+{
+  "name": "luyett-cdn",
+  "title": "luyett 路也聚合（CDN版）",
+  "description": "Darklessing/catvod luyett.juhe.rex 的 CDN 地址版，模块仍来自原仓库，仅换加速地址。",
+  "icon": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/icon/luye.PNG",
+  "logo": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/icon/luye.PNG",
+  "widgets": [
+    {
+      "id": "rex.wanoujuhe",
+      "title": "玩偶聚合",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "luyett",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/wanoujuhe%28rex%29.js"
+    },
+    {
+      "id": "rex.tgsou",
+      "title": "TG搜",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "luyett",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/tgsou%28rex%29.js"
+    },
+    {
+      "id": "rex.dongpiandi",
+      "title": "懂片帝",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "luyett",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/dongpiandi.js"
+    },
+    {
+      "id": "rex.tvbyunbo",
+      "title": "TVB云播",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "luyett",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/TVByunbo.js"
+    },
+    {
+      "id": "rex.shanzha",
+      "title": "山楂",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "luyett",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/shanzha.js"
+    },
+    {
+      "id": "rex.fenzhu",
+      "title": "粉猪",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "VLE",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/fenzhu.js"
+    },
+    {
+      "id": "rex.juxiafan",
+      "title": "剧下饭",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "VLE",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/juxiafan.js"
+    },
+    {
+      "id": "rex.mengtaiqi",
+      "title": "蒙太奇",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "VLE",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/mengtaiqi.js"
+    },
+    {
+      "id": "rex.piku",
+      "title": "皮库",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "VLE",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/piku.js"
+    },
+    {
+      "id": "rex.xianyu",
+      "title": "咸鱼",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "VLE",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/xianyu.js"
+    },
+    {
+      "id": "rex.xiaohuangren",
+      "title": "小黄人",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "VLE",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/xiaohuangren.js"
+    },
+    {
+      "id": "rex.xiaoshizi",
+      "title": "小柿子",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "VLE",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/xiaoshizi.js"
+    },
+    {
+      "id": "rex.zhuijudaren",
+      "title": "追剧达人",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "VLE",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/zhuijudaren.js"
+    },
+    {
+      "id": "rex.pianku",
+      "title": "片库",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "speedo",
+      "icon": "",
+      "url": "https://cdn.jsdelivr.net/gh/Darklessing/catvod@main/rex/modules/pianku.js"
+    }
+  ]
+}
